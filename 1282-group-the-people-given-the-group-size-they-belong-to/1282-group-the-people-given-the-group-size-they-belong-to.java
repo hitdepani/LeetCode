@@ -1,22 +1,19 @@
 class Solution {
     public List<List<Integer>> groupThePeople(int[] groupSizes) {
         List<List<Integer>> list= new ArrayList<>();
+        Map<Integer,List<Integer>> map=new HashMap<>();
         int n=groupSizes.length;
         for(int i=0;i<n;i++)
         {
-            List<Integer> li= new ArrayList<>();
             int x=groupSizes[i];
-            for(int j=0;j<n&&x!=-1&&li.size()<x;j++)
+            map.putIfAbsent(x,new ArrayList<>());
+            List<Integer> li=map.get(x);
+            li.add(i);
+            if(li.size()==x)
             {
-                if(groupSizes[j]==x)
-                {
-                    li.add(j);
-                    groupSizes[j]=-1;
-                }
-                
+                list.add(li);
+                map.remove(x);
             }
-            if(li.size()>0)
-            list.add(li);
         }
         return list;
     }
