@@ -1,24 +1,13 @@
 class Solution {
     public List<List<Integer>> findMatrix(int[] nums) {
-        Arrays.sort(nums);
-        int n=nums.length;
-        int c=nums.length;
-        List<List<Integer>> list= new ArrayList<>();
-        while(c>0)
-        {
-            List<Integer> li = new ArrayList<>();
-            int last=-1;
-            for(int j=0;j<n;j++)
-            {
-                if(nums[j]!=0&&nums[j]!=last)
-                {
-                    li.add(nums[j]);
-                    last=nums[j];
-                    nums[j]=0;
-                    c--;
-                }
+        int[] freq=new int[nums.length+1];
+        List<List<Integer>> list=new ArrayList<>();
+        for(int x:nums) {
+            if(freq[x]>=list.size()) {
+                list.add(new ArrayList<>());
             }
-            list.add(li);
+            list.get(freq[x]).add(x);
+            freq[x]++;
         }
         return list;
     }
