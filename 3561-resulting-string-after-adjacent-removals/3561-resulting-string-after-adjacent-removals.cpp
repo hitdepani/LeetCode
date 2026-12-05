@@ -1,7 +1,6 @@
 class Solution {
 public:
     string resultingString(string s) {
-       //stack<char> st;
         string st;
         int n=s.size();
         for(int i=0;i<n;i++)
@@ -17,8 +16,7 @@ public:
                 else
                 st.push_back(s[i]);
             }
-        }
-        
+        }        
         return st;
     }
 };
