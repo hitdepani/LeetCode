@@ -1,11 +1,10 @@
 class Solution {
 public:
     int minDeletion(string s, int k) {
-        int n=s.size();
-        vector<int> arr(26);
+        int arr[26]={0};
         for(char c:s)
         arr[c-'a']++;
-        sort(arr.begin(),arr.end());
+        sort(arr,arr+26);
         int ans=0;
         for(int i=25-k;i>=0;i--)
         {
