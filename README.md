@@ -210,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/hitdepani/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/hitdepani/LeetCode/tree/master/0224-basic-calculator) |
 | [0282-expression-add-operators](https://github.com/hitdepani/LeetCode/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/hitdepani/LeetCode/tree/master/0319-bulb-switcher) |
 | [0445-add-two-numbers-ii](https://github.com/hitdepani/LeetCode/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/hitdepani/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/hitdepani/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -698,4 +699,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3444-minimum-increments-for-target-multiples-in-an-array](https://github.com/hitdepani/LeetCode/tree/master/3444-minimum-increments-for-target-multiples-in-an-array) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/hitdepani/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
